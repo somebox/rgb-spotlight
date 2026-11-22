@@ -192,7 +192,7 @@ Hand-soldered on each assembled driver: J1 and J2 (JST B3B-XH-A, C144394, on the
 
 | order | PCB | version | house | PCBs / assembled | status | order no. | price | last note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [2026-11-16-v2-first](production/orders/2026-11-16-v2-first/ORDER.md) | driver | v2.4 | JLCPCB | 5 / 5 | draft 2026-11-18 |  | 49.66 USD |  |
+| [2026-11-16-v2-first](production/orders/2026-11-16-v2-first/ORDER.md) | driver | v2.4 | JLCPCB | 5 / 5 | in-production 2026-11-22 | W2026111905123922 | 49.51 USD | JLC's mail of 2026-11-22 (09:33 CET, noreply@jlcpcb.com): the parts placement of SMT026111864042 (driver v2.4, front, 5 assembled) is completed and waits for the user's confirmation in the order history; unconfirmed after 72 hours, JLC produces it as placed. JLC's order page (read only, 10:10 CET, all four pages of the order's items): order W2026111905123922 (paid 2026-11-21, In Production, $2,674.09) shows '1 items Require Action'; SMT026111864042 is $45.51, Production Progress, with DFM Analysis and Confirm Parts Placement, 'within 2d23h'; its PCB Y200 is $4.00, in Data Preparation; no other line has the button. Not confirmed by the mail task: the confirmation is the user's. The orders tracker's placement review of that morning (replies/2026-11-22-jlc-placement-review.md, about 09:40) checked the 16 parts JLC revised of the 37 (U3, U4, U7, D2-D4, J3-J5, L2, L3, R2, R3, C7-C9) and U2, U5 against upload/driver/PLACEMENT-driver-v2.4-jlcpcb.md and found every one right |
 | [2026-11-16-v2-first](production/orders/2026-11-16-v2-first/ORDER.md) | led | v2.0 | JLCPCB | 5 / 5 | in-production 2026-11-22 | W2026111905123922 | 55.42 USD | JLC's mail of 2026-11-22 (05:22 CET, noreply@jlcpcb.com): the parts placement of SMT026111864021 (LED board v2.0, 5 assembled) is completed and waits for the user's confirmation in the order history; unconfirmed after 72 hours, JLC produces it as placed. JLC's order page (read only, 06:15 CET): order W2026111905123922 (paid 2026-11-21, In Production) shows '1 items Require Action'; SMT026111864021 is $51.42, 'Advanced option review finished', Production Progress, with DFM Analysis and Confirm Parts Placement, 'within 2d23h'; its PCB Y198 is $4.00, in Data Preparation. Not confirmed by the mail task: the confirmation is the user's. The orders tracker's placement review of that morning (replies/2026-11-22-jlc-placement-review.md) checked LED1 and the JLC-revised LED2 and LED3 against upload/led/PLACEMENT-led-v2.0-jlcpcb.md and found all three right |
 | [2026-11-16-v2-first](production/orders/2026-11-16-v2-first/ORDER.md) | led35 | v1.0 | JLCPCB | 10 / 0 | draft 2026-11-18 |  | 5.00 USD |  |
 
@@ -200,7 +200,7 @@ Hand-soldered on each assembled driver: J1 and J2 (JST B3B-XH-A, C144394, on the
 
 | PCB | in KiCad | released | state | parts a board (USD) | latest order | in stock | parts on hand build |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [driver](boards/driver) | v2.4 | v2.4 2026-11-17 | changed | 1.93, 8 ext. | 2026-11-16-v2-first: draft |  |  |
+| [driver](boards/driver) | v2.4 | v2.4 2026-11-17 | changed | 1.93, 8 ext. | 2026-11-16-v2-first: in-production |  |  |
 | [led](boards/led) | v2.0 | v2.0 2026-11-16 | changed | 0.79, 3 ext. | 2026-11-16-v2-first: in-production |  |  |
 | [led35](boards/led35) | v1.0 | v1.0 2026-11-18 | released |  | 2026-11-16-v2-first: draft |  |  |
 
