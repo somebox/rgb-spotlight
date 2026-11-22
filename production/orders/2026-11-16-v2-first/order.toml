@@ -431,3 +431,12 @@ note = "LCSC cart 'nov-2026 message sign': 12 lines added by another session on 
 date = 2026-11-18
 status = "draft"
 note = "the whole order with the 10 bare led35 boards: boards $102.31 (driver Y200 $49.66, LED board Y198 $47.65, led35 Y202 $5.00) + sheet metal $157.95 + carriers $26.65 = $286.91; DHL $104.99 for 5.51 kg (was $98.36 for 5.30 kg), coupon -$6.00: $385.90, ships about 2026-11-24 (boards alone: $102.31 + $26.97 - $6.00 = $123.28, 0.90 kg). Thread and press-nut charges come after JLCCNC's review of the submitted order. The LCSC parts ($26.18) are a separate order. Nothing paid; all lines left unticked"
+
+[[event]]
+date = 2026-11-22
+status = "in-production"
+pcb = "led"
+order_no = "W2026111905123922"
+price = 55.42
+currency = "USD"
+note = "JLC's mail of 2026-11-22 (05:22 CET, noreply@jlcpcb.com): the parts placement of SMT026111864021 (LED board v2.0, 5 assembled) is completed and waits for the user's confirmation in the order history; unconfirmed after 72 hours, JLC produces it as placed. JLC's order page (read only, 06:15 CET): order W2026111905123922 (paid 2026-11-21, In Production) shows '1 items Require Action'; SMT026111864021 is $51.42, 'Advanced option review finished', Production Progress, with DFM Analysis and Confirm Parts Placement, 'within 2d23h'; its PCB Y198 is $4.00, in Data Preparation. Not confirmed by the mail task: the confirmation is the user's. The orders tracker's placement review of that morning (replies/2026-11-22-jlc-placement-review.md) checked LED1 and the JLC-revised LED2 and LED3 against upload/led/PLACEMENT-led-v2.0-jlcpcb.md and found all three right"
