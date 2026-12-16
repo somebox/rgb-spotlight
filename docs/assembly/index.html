@@ -135,11 +135,12 @@ nav.toc a span:first-child { font-family: var(--font-mono); font-size: 12.5px; c
 
 /* Parts table */
 .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-table.parts { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 640px; }
+table.parts { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 760px; }
 table.parts th { text-align: left; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1.5px solid var(--ink); }
 table.parts td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
 table.parts td.n, table.parts th.n { text-align: right; font-family: var(--font-mono); white-space: nowrap; padding-right: 18px; }
 table.parts td:last-child { color: var(--ink-2); padding-right: 0; }
+table.parts td.src { font-size: 13px; color: var(--ink-2); min-width: 9em; }
 table.parts tr.grp td { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); padding-top: 16px; border-bottom: 1px solid var(--ink-3); }
 ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 5px; font-size: 14px; color: var(--ink-2); }
 ul.plain b { color: var(--ink); font-weight: 600; }
@@ -332,6 +333,7 @@ pre { margin: 0; font-family: var(--font-mono); font-size: 12.5px; background: v
     <span class="eyebrow">What one lamp is made of</span>
     <h2>Parts</h2>
     <p class="muted">26 kinds of part, 78 pieces. Each sheet is drawn at one scale, the fasteners about twice as large as the housing parts. The count after × is per lamp.</p>
+    <p class="muted"><b>Source</b> says where each part comes from. The JLC order is W2026111905123922: both boards, the sheet metal (JLCCNC) and the carriers (JLC3DP). The LCSC order is WM2611190181, the XH headers. The AliExpress orders of 2026-11-19 bring the lenses, the sleeve and the silicone. <i>Your stock</i> means the builder supplies it. <span class="tag open">to buy</span> means not bought yet: PRODUCTION.md, "Parts for the open orders", lists them.</p>
   </div>
   <figure class="plate">
     <img src="img/parts-housing.webp" width="1600" height="1280" alt="The housing parts, boards and a lens laid out and numbered 1 to 12">
@@ -342,37 +344,37 @@ pre { margin: 0; font-family: var(--font-mono); font-size: 12.5px; background: v
   </figure>
   <div class="tablewrap">
     <table class="parts">
-      <thead><tr><th class="n">No.</th><th>Part</th><th class="n">Per lamp</th><th class="n">For 5</th><th>What it is, where it comes from</th></tr></thead>
+      <thead><tr><th class="n">No.</th><th>Part</th><th class="n">Per lamp</th><th class="n">For 5</th><th>Source</th><th>What it is</th></tr></thead>
       <tbody>
-        <tr class="grp"><td colspan="5">Housing: sheet metal from JLCCNC (Al 5052) and one print</td></tr>
-        <tr><td class="n"><b class="pn">1</b></td><td>Shell</td><td class="n">1</td><td class="n">5</td><td>1.5 mm, black powder coat. Front face with the 54 mm window, four walls with vent slots.</td></tr>
-        <tr><td class="n"><b class="pn">2</b></td><td>Cap</td><td class="n">1</td><td class="n">5</td><td>1.5 mm, black. Comes with 8 press nuts fitted: M3 top and bottom, M4 in each side rim, 4 × M3 in the back.</td></tr>
-        <tr><td class="n"><b class="pn">3</b></td><td>Hood</td><td class="n">1</td><td class="n">5</td><td>1.5 mm, black, 84 mm square (round 8, D36). Three lens windows, eight lugs for the door pins.</td></tr>
-        <tr><td class="n"><b class="pn">4</b></td><td>Door</td><td class="n">4</td><td class="n">20</td><td>1.0 mm, black. One part four times: 40 mm from hinge to tip, 71 mm wide.</td></tr>
-        <tr><td class="n"><b class="pn">5</b></td><td>Yoke</td><td class="n">1</td><td class="n">5</td><td>3 mm, black.</td></tr>
-        <tr><td class="n"><b class="pn">6</b></td><td>Plate</td><td class="n">1</td><td class="n">5</td><td>3 mm, bare, 58.5 mm square, 10 × M3 threads and the 12 mm bore. It has a front and a back: see step 5.</td></tr>
-        <tr><td class="n"><b class="pn">7</b></td><td>Fin</td><td class="n">4</td><td class="n">20</td><td>3 mm, bare, 61 mm square.</td></tr>
-        <tr><td class="n"><b class="pn">8</b></td><td>Spacer</td><td class="n">8</td><td class="n">40</td><td>3 mm, bare, 30 mm round.</td></tr>
-        <tr><td class="n"><b class="pn">9</b></td><td>Carrier</td><td class="n">1</td><td class="n">5</td><td>JLC3DP, MJF PA12, dyed black. Holds the three lenses by their flanges. The order has two more, 0.5 and 1.0 mm taller (appendix B).</td></tr>
-        <tr class="grp"><td colspan="5">Boards and optics</td></tr>
-        <tr><td class="n"><b class="pn">10</b></td><td>LED board v2.0</td><td class="n">1</td><td class="n">5</td><td>Aluminium, white mask, the three LEDs fitted by JLC. Arrives with JLC's edge rails on.</td></tr>
-        <tr><td class="n"><b class="pn">11</b></td><td>Driver board v2.4</td><td class="n">1</td><td class="n">5</td><td>Assembled by JLC except J1 and J2.</td></tr>
-        <tr><td class="n"><b class="pn">12</b></td><td>Lens</td><td class="n">3</td><td class="n">15</td><td>Generic 20 mm PMMA TIR lens without holder, 30°, smooth face (AliExpress item 1005002662759375). 20 ordered on 2026-11-19: 15 and 5 spare. The listing has no drawing, so the fit is not known: step 9.</td></tr>
-        <tr><td class="n"><b class="pn">13</b></td><td>LED lead</td><td class="n">3</td><td class="n">15</td><td>JST XHP-2 plug (C144401), two SXH-001T-P0.6 contacts (C140573), two wires of about 8 cm; or a ready-made XH 2-pin lead. From own stock.</td></tr>
-        <tr><td class="n"><b class="pn">14</b></td><td>XH 3-pin header</td><td class="n">2</td><td class="n">10</td><td>JST B3B-XH-A (C144394), for J1 and J2. In LCSC order WM2611190181.</td></tr>
-        <tr class="grp"><td colspan="5">Fasteners, to buy (PRODUCTION.md, Parts for the open orders)</td></tr>
-        <tr><td class="n"><b class="pn">15</b></td><td>Tie stud</td><td class="n">3</td><td class="n">15</td><td>M3 threaded rod (DIN 976-1), cut to 45 mm. One metre gives 20.</td></tr>
-        <tr><td class="n"><b class="pn">16</b></td><td>Washer M3, steel</td><td class="n">3</td><td class="n">15</td><td>DIN 125-A 3.2, 7 × 0.5 mm.</td></tr>
-        <tr><td class="n"><b class="pn">17</b></td><td>Nut M3, steel</td><td class="n">3</td><td class="n">15</td><td>ISO 4032. Clamps the stack.</td></tr>
-        <tr><td class="n"><b class="pn">18</b></td><td>Standoff, polyamide</td><td class="n">3</td><td class="n">15</td><td>Hex, M3 female-female × 12 mm.</td></tr>
-        <tr><td class="n"><b class="pn">19</b></td><td>Driver screw, polyamide</td><td class="n">3</td><td class="n">15</td><td>Pan head M3 × 6.</td></tr>
-        <tr><td class="n"><b class="pn">20</b></td><td>Screw M3 × 6</td><td class="n">6</td><td class="n">30</td><td>ISO 7380 button head. Four for the shell, two for the cap.</td></tr>
-        <tr><td class="n"><b class="pn">21</b></td><td>LED screw M3 × 20</td><td class="n">3</td><td class="n">15</td><td>ISO 7380 button head, black.</td></tr>
-        <tr><td class="n"><b class="pn">22</b></td><td>Door pin M3 × 8</td><td class="n">8</td><td class="n">40</td><td>ISO 7380 button head.</td></tr>
-        <tr><td class="n"><b class="pn">23</b></td><td>Nylock nut M3</td><td class="n">8</td><td class="n">40</td><td>DIN 985. One on each door pin.</td></tr>
-        <tr><td class="n"><b class="pn">24</b></td><td>Knob</td><td class="n">2</td><td class="n">10</td><td>Elesa VC.692/25 p-M4x10 (code 166132): five lobes, 25 mm, M4 × 10 stud. A printed one is an option (<code>mech/housing/README.md</code>).</td></tr>
-        <tr><td class="n"><b class="pn">25</b></td><td>Washer M4, steel</td><td class="n">2</td><td class="n">10</td><td>DIN 9021, 4.3 × 12 × 1.0 mm. Under the knob.</td></tr>
-        <tr><td class="n"><b class="pn">26</b></td><td>Washer M4, polyamide</td><td class="n">2</td><td class="n">10</td><td>DIN 125-A, 4.3 × 9 × 0.8 mm. Between yoke and shell: the pivot's friction face.</td></tr>
+        <tr class="grp"><td colspan="6">Housing: sheet metal from JLCCNC (Al 5052) and one print</td></tr>
+        <tr><td class="n"><b class="pn">1</b></td><td>Shell</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLCCNC</td><td>1.5 mm, black powder coat. Front face with the 54 mm window, four walls with vent slots.</td></tr>
+        <tr><td class="n"><b class="pn">2</b></td><td>Cap</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLCCNC</td><td>1.5 mm, black. Comes with 8 press nuts fitted: M3 top and bottom, M4 in each side rim, 4 × M3 in the back.</td></tr>
+        <tr><td class="n"><b class="pn">3</b></td><td>Hood</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLCCNC</td><td>1.5 mm, black, 84 mm square (round 8, D36). Three lens windows, eight lugs for the door pins.</td></tr>
+        <tr><td class="n"><b class="pn">4</b></td><td>Door</td><td class="n">4</td><td class="n">20</td><td class="src">JLC order, JLCCNC</td><td>1.0 mm, black. One part four times: 40 mm from hinge to tip, 71 mm wide.</td></tr>
+        <tr><td class="n"><b class="pn">5</b></td><td>Yoke</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLCCNC</td><td>3 mm, black.</td></tr>
+        <tr><td class="n"><b class="pn">6</b></td><td>Plate</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLCCNC</td><td>3 mm, bare, 58.5 mm square, 10 × M3 threads and the 12 mm bore. It has a front and a back: see step 5.</td></tr>
+        <tr><td class="n"><b class="pn">7</b></td><td>Fin</td><td class="n">4</td><td class="n">20</td><td class="src">JLC order, JLCCNC</td><td>3 mm, bare, 61 mm square.</td></tr>
+        <tr><td class="n"><b class="pn">8</b></td><td>Spacer</td><td class="n">8</td><td class="n">40</td><td class="src">JLC order, JLCCNC</td><td>3 mm, bare, 30 mm round.</td></tr>
+        <tr><td class="n"><b class="pn">9</b></td><td>Carrier</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order, JLC3DP</td><td>MJF PA12, dyed black. Holds the three lenses by their flanges. The order has two more, 0.5 and 1.0 mm taller (appendix B).</td></tr>
+        <tr class="grp"><td colspan="6">Boards and optics</td></tr>
+        <tr><td class="n"><b class="pn">10</b></td><td>LED board v2.0</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order</td><td>Aluminium, white mask, the three LEDs fitted by JLC. Arrives with JLC's edge rails on.</td></tr>
+        <tr><td class="n"><b class="pn">11</b></td><td>Driver board v2.4</td><td class="n">1</td><td class="n">5</td><td class="src">JLC order</td><td>Assembled by JLC except J1 and J2.</td></tr>
+        <tr><td class="n"><b class="pn">12</b></td><td>Lens</td><td class="n">3</td><td class="n">15</td><td class="src">AliExpress order</td><td>Generic 20 mm PMMA TIR lens without holder, 30°, smooth face (AliExpress item 1005002662759375). 20 ordered on 2026-11-19: 15 and 5 spare. The listing has no drawing, so the fit is not known: step 9.</td></tr>
+        <tr><td class="n"><b class="pn">13</b></td><td>LED lead</td><td class="n">3</td><td class="n">15</td><td class="src">your stock</td><td>JST XHP-2 plug (C144401), two SXH-001T-P0.6 contacts (C140573), two wires of about 8 cm; or a ready-made XH 2-pin lead. The LCSC numbers are for reference: these weren't in the LCSC order.</td></tr>
+        <tr><td class="n"><b class="pn">14</b></td><td>XH 3-pin header</td><td class="n">2</td><td class="n">10</td><td class="src">LCSC order</td><td>JST B3B-XH-A (C144394), for J1 and J2.</td></tr>
+        <tr class="grp"><td colspan="6">Fasteners, to buy (PRODUCTION.md, Parts for the open orders)</td></tr>
+        <tr><td class="n"><b class="pn">15</b></td><td>Tie stud</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>M3 threaded rod (DIN 976-1), cut to 45 mm. One metre gives 20.</td></tr>
+        <tr><td class="n"><b class="pn">16</b></td><td>Washer M3, steel</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>DIN 125-A 3.2, 7 × 0.5 mm.</td></tr>
+        <tr><td class="n"><b class="pn">17</b></td><td>Nut M3, steel</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>ISO 4032. Clamps the stack.</td></tr>
+        <tr><td class="n"><b class="pn">18</b></td><td>Standoff, polyamide</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>Hex, M3 female-female × 12 mm.</td></tr>
+        <tr><td class="n"><b class="pn">19</b></td><td>Driver screw, polyamide</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>Pan head M3 × 6.</td></tr>
+        <tr><td class="n"><b class="pn">20</b></td><td>Screw M3 × 6</td><td class="n">6</td><td class="n">30</td><td class="src"><span class="tag open">to buy</span></td><td>ISO 7380 button head. Four for the shell, two for the cap.</td></tr>
+        <tr><td class="n"><b class="pn">21</b></td><td>LED screw M3 × 20</td><td class="n">3</td><td class="n">15</td><td class="src"><span class="tag open">to buy</span></td><td>ISO 7380 button head, black.</td></tr>
+        <tr><td class="n"><b class="pn">22</b></td><td>Door pin M3 × 8</td><td class="n">8</td><td class="n">40</td><td class="src"><span class="tag open">to buy</span></td><td>ISO 7380 button head.</td></tr>
+        <tr><td class="n"><b class="pn">23</b></td><td>Nylock nut M3</td><td class="n">8</td><td class="n">40</td><td class="src"><span class="tag open">to buy</span></td><td>DIN 985. One on each door pin.</td></tr>
+        <tr><td class="n"><b class="pn">24</b></td><td>Knob</td><td class="n">2</td><td class="n">10</td><td class="src"><span class="tag open">to buy</span> Elesa or a distributor</td><td>Elesa VC.692/25 p-M4x10 (code 166132): five lobes, 25 mm, M4 × 10 stud. A printed one is an option (<code>mech/housing/README.md</code>).</td></tr>
+        <tr><td class="n"><b class="pn">25</b></td><td>Washer M4, steel</td><td class="n">2</td><td class="n">10</td><td class="src"><span class="tag open">to buy</span></td><td>DIN 9021, 4.3 × 12 × 1.0 mm. Under the knob.</td></tr>
+        <tr><td class="n"><b class="pn">26</b></td><td>Washer M4, polyamide</td><td class="n">2</td><td class="n">10</td><td class="src"><span class="tag open">to buy</span></td><td>DIN 125-A, 4.3 × 9 × 0.8 mm. Between yoke and shell: the pivot's friction face.</td></tr>
       </tbody>
     </table>
   </div>
@@ -411,10 +413,10 @@ pre { margin: 0; font-family: var(--font-mono); font-size: 12.5px; background: v
     <div style="display:grid; gap:8px">
       <h4>Supplies</h4>
       <ul class="plain">
-        <li><b>Thermal paste</b>: under the LED board, on the plate's front rim, and in every joint of the stack.</li>
-        <li><b>Thread-lock, medium strength</b>: the studs in the plate.</li>
+        <li><b>Thermal paste</b>: under the LED board, on the plate's front rim, and in every joint of the stack. <span class="tag open">to buy</span></li>
+        <li><b>Thread-lock, medium strength</b>: the studs in the plate. <span class="tag open">to buy</span></li>
         <li><b>Solder.</b></li>
-        <li><b>Wire</b> for the leads: 24 AWG with thin high-temperature insulation, at most 1.5 mm across. Not silicone (D24).</li>
+        <li><b>Wire</b> for the leads: 24 AWG with thin high-temperature insulation, at most 1.5 mm across. Not silicone (D24). From your stock, as the leads <b class="pn">13</b>.</li>
         <li><b>Sleeve</b> for the six wires in the LED board's hole (D20): silicone-coated fibreglass, black, 200 °C, in 4 mm and 5 mm inner diameter. Ordered at AliExpress on 2026-11-19. <span class="tag open">open</span> Which size fits: step 3.</li>
         <li><b>Black silicone</b>, a dab for the wire hole (D27): Kafuter K-704B, RTV. Ordered at AliExpress on 2026-11-19. <span class="tag open">open</span> When it goes on: step 8.</li>
       </ul>
